@@ -49,7 +49,7 @@ Splitting 256 experts into 8 groups of 32 and dispatching each group as a **pers
 ## Files
 
 - `moe_expert_sharding.py` — Main benchmark script comparing PS single, NPS single, and 8×PS multi-stream
-- `fast_launch_ext.cpp` — C++ extension for low-overhead multi-stream dispatch (bypasses Python per-kernel overhead)
+- `fast_launch_ext.hip` — HIP C++ extension for low-overhead multi-stream dispatch (bypasses Python per-kernel overhead)
 - `trace_comparison.json` — PyTorch profiler chrome trace showing all three approaches
 
 ## Usage

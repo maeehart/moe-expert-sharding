@@ -24,7 +24,7 @@ torch.set_default_device("cuda")
 # ── Build C++ extension ──────────────────────────────────────────────
 
 def build_ext():
-    src_path = Path(__file__).parent / "fast_launch_ext.cpp"
+    src_path = Path(__file__).parent / "fast_launch_ext.hip"
     return torch.utils.cpp_extension.load(
         name="fast_launch_ext",
         sources=[str(src_path)],
